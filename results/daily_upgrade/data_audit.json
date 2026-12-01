@@ -1,0 +1,11 @@
+{
+  "stocks": 300,
+  "rows": 450144,
+  "first_date": "2020-01-02",
+  "last_date": "2026-09-30",
+  "zero_volume_rows": 459,
+  "nonpositive_prices": 0,
+  "original_reconciliation_fields": 35,
+  "source_sha256": "3ace272d433ae28ee649035744d6f58bd70259cbe23c1cfc3326076b3ba4104e",
+  "universe": "Original 300-stock static pool; no historical constituents added; survivorship bias unresolved"
+}

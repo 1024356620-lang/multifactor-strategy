@@ -1,0 +1,25 @@
+{
+  "description": "Multifactor; one-way25bps; annualization4/quarters; daily Sharpe/drawdown; separate initial cash1 by period",
+  "checks": [
+    [
+      "development_combo_50_50_full_rebuild",
+      "annual_return",
+      "17.32%"
+    ],
+    [
+      "development_combo_50_50_delta",
+      "annual_return",
+      "18.37%"
+    ],
+    [
+      "development_combo_50_50_delta",
+      "max_drawdown",
+      "-26.79%"
+    ],
+    [
+      "followup_combo_50_50_delta",
+      "total_return",
+      "6.97%"
+    ]
+  ]
+}

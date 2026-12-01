@@ -1,0 +1,42 @@
+{
+  "scope": "Daily accounting and execution comparison; original factor definitions, stock order, ranking, top 25 percent and 50/50 weights unchanged",
+  "periods": {
+    "development": [
+      "2020-04-01",
+      "2025-09-30"
+    ],
+    "followup": [
+      "2025-10-01",
+      "2026-09-30"
+    ]
+  },
+  "period_initialization": "Each reported period begins independently with cash 1; no inherited holdings across development/followup boundary",
+  "signal": "Original first trading day of each quarter close; execute next trading day open",
+  "schemes": [
+    "market_equal",
+    "current_2f",
+    "lowvol_only",
+    "combo_50_50"
+  ],
+  "policies": {
+    "legacy_credit": "Diagnostic reconstruction only: original positive-price fill model, invest full starting equity and debit fees; temporary negative cash, no borrowing interest; liquidate quarter end at last valid close",
+    "funded_price_only": "Same positive-price execution assumptions and quarterly exit but purchases and fees limited to cash",
+    "quarter_exit": "Cash-funded, conservative execution proxy, exit each quarter end, retry blocked exits on following opens; empty gap before next entry where fills allow",
+    "full_rebuild": "Cash-funded, carry to next rebalance open, sell all fillable holdings and rebuild targets",
+    "delta": "Cash-funded, carry to next rebalance open, sell overweights and buy deficits only"
+  },
+  "primary_comparison": "delta versus full_rebuild: identical target signals and execution dates; zero-cost equivalence checked, blocked fills/fee-driven allocation differences reported",
+  "secondary_comparison": "quarter_exit versus full_rebuild identifies effects of holding the quarter-boundary gap as well as different execution prices; not labeled fee savings alone",
+  "trade_model": "Positive execution price, positive daily volume/amount, non-one-price daily bar; this is an ex-post conservative fill proxy, not exact opening-limit/queue modeling. Blocked positions remain assets, unavailable buys remain cash. Buy requests are scaled to available cash including costs; target weights can deviate under costs/blocked fills",
+  "termination": "All policies attempt liquidation at period end; unfilled terminal positions remain marked and explicitly reported",
+  "cost_bps_per_side": [
+    0,
+    10,
+    25,
+    50
+  ],
+  "diagnostic_cost_bps": 25,
+  "risk_metrics": "Daily close equity and initial equity 1; daily Sharpe annualized sqrt(252); comparable return annualized using 4/number_of_quarters, with 252-day CAGR separately saved",
+  "limits": "Original static 300-stock pool and adjusted prices retained; no historical constituents, lot sizing, capacity, exact limits or real execution claims; already observed followup is not new blind out-of-sample evidence",
+  "selection": "No performance-based parameter search or combination-weight optimization"
+}

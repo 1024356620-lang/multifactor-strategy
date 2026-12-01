@@ -1,0 +1,80 @@
+{
+  "protocol": {
+    "scope": "Daily accounting and execution comparison; original factor definitions, stock order, ranking, top 25 percent and 50/50 weights unchanged",
+    "periods": {
+      "development": [
+        "2020-04-01",
+        "2025-09-30"
+      ],
+      "followup": [
+        "2025-10-01",
+        "2026-09-30"
+      ]
+    },
+    "period_initialization": "Each reported period begins independently with cash 1; no inherited holdings across development/followup boundary",
+    "signal": "Original first trading day of each quarter close; execute next trading day open",
+    "schemes": [
+      "market_equal",
+      "current_2f",
+      "lowvol_only",
+      "combo_50_50"
+    ],
+    "policies": {
+      "legacy_credit": "Diagnostic reconstruction only: original positive-price fill model, invest full starting equity and debit fees; temporary negative cash, no borrowing interest; liquidate quarter end at last valid close",
+      "funded_price_only": "Same positive-price execution assumptions and quarterly exit but purchases and fees limited to cash",
+      "quarter_exit": "Cash-funded, conservative execution proxy, exit each quarter end, retry blocked exits on following opens; empty gap before next entry where fills allow",
+      "full_rebuild": "Cash-funded, carry to next rebalance open, sell all fillable holdings and rebuild targets",
+      "delta": "Cash-funded, carry to next rebalance open, sell overweights and buy deficits only"
+    },
+    "primary_comparison": "delta versus full_rebuild: identical target signals and execution dates; zero-cost equivalence checked, blocked fills/fee-driven allocation differences reported",
+    "secondary_comparison": "quarter_exit versus full_rebuild identifies effects of holding the quarter-boundary gap as well as different execution prices; not labeled fee savings alone",
+    "trade_model": "Positive execution price, positive daily volume/amount, non-one-price daily bar; this is an ex-post conservative fill proxy, not exact opening-limit/queue modeling. Blocked positions remain assets, unavailable buys remain cash. Buy requests are scaled to available cash including costs; target weights can deviate under costs/blocked fills",
+    "termination": "All policies attempt liquidation at period end; unfilled terminal positions remain marked and explicitly reported",
+    "cost_bps_per_side": [
+      0,
+      10,
+      25,
+      50
+    ],
+    "diagnostic_cost_bps": 25,
+    "risk_metrics": "Daily close equity and initial equity 1; daily Sharpe annualized sqrt(252); comparable return annualized using 4/number_of_quarters, with 252-day CAGR separately saved",
+    "limits": "Original static 300-stock pool and adjusted prices retained; no historical constituents, lot sizing, capacity, exact limits or real execution claims; already observed followup is not new blind out-of-sample evidence",
+    "selection": "No performance-based parameter search or combination-weight optimization"
+  },
+  "numpy": "2.5.1",
+  "pandas": "3.0.5",
+  "source_snapshot": {
+    "source": "<LOCAL_PATH_NOT_PUBLISHED>",
+    "source_data_sha256": "3ace272d433ae28ee649035744d6f58bd70259cbe23c1cfc3326076b3ba4104e",
+    "source_code_sha256": {
+      "anomaly.py": "17d841920346279926ff5f4de1eb2940a679da1a226181e076d3fbba841717d5",
+      "attribution.py": "fc18bc456639a40b934d58c3068ebd02c1506ba6585fa0365057c9392816b5a5",
+      "backtest.py": "f737dee7e7cbdcc66c3d74b4f2a222ee49770be8bfadbe6cedef1d19fa83204c",
+      "config.py": "88f5e0633884d73c6b26515ba3813bb5a5b0dc4905d85210d12692d9765b0ab6",
+      "conftest.py": "f68c5716e286c5d7d9f1cd0c6c9bfbdb1b5e5c9ac3d0bea0be439c59161fed66",
+      "daily_nav.py": "bf16056167b75f90b6070c0cf855e2a08024ce7fcab4d76abf783c4c2fd39ff4",
+      "data_loader.py": "b0ca1de7e22dd7b30f9ecca59a7fe6db965954e236fd601eed05ae0a3bdc16a5",
+      "factor_calc.py": "c7ab24dc54e2474a0cfe685c2129b75422289cca06614354e4820f31abeb485d",
+      "fundamental.py": "e3ef1dfffcec69a95de04a1bdba25ab09a2008721280f82739d375b952a00a57",
+      "ic_analysis.py": "30b9ab075bd654098fc0052481efc54c17e63890371d6777f70698229cbbea7d",
+      "industry.py": "69e2ec75476a16616d69a82df23c4a9560f66566864fbffb20befbd700f35ace",
+      "ledger.py": "bbf71e3e7eb5c6aeb8e1cf5190071cd25e11e83fb4c1d89a1e356a6eb074b9f1",
+      "main.py": "3b12409ff124b7c6cc4c07e3e329027f1044ca70eba54410c8ab67bc0df22ea9",
+      "plot_results.py": "9c446bb8dc6137a34ab2393ad9cba1f066c046a9a5e97252564b7aca26dfef73",
+      "preprocess.py": "e8e65103ebd455d855b70379b275eb965106fbe2bfdaba11f9ab5e26fdbf6028",
+      "run_attribution.py": "42ae253d4c7bc8d582bd5c46207f40789f390d1efd98f05150400a38f8e60907",
+      "run_experiments_dev.py": "1d10e2e4f17337984d6db94f3c29f61cd8c85bee860c5b5a9b13fd4771551485",
+      "run_frozen_test.py": "0a7ff1d18bcb86210ec69c16389ca49cf2cb823e2cad55d97aeb7c50a4720a4e",
+      "valuation.py": "0b2faf2197d5fc03d34353a63cd7f69106c6e1b0106eca1c4c3f93e8e2c4fb78"
+    }
+  },
+  "code_sha256": {
+    "daily_engine.py": "434a736f192357001f39e367838a09f6d97a8796ed0b0b780d018793f601914c",
+    "run_daily_upgrade.py": "716bfd9b1d1b23aac590c022d76d6b71d12d8ab2ce8609846b08f5a589dfa23b",
+    "signals.py": "c3bb95ee181fff41e41f21928a14cb7c106ac1a350b1735590b447037fd492d8",
+    "test_daily_engine.py": "c85bc80c690dd8917fcfd8a7b57ffde8a4374ad64c00ba4badb0cd277720ba7c"
+  },
+  "series": 112,
+  "legacy_quarters_reconciled": 104,
+  "max_original_daily_reconstruction_error": 8.298917109073045e-15
+}

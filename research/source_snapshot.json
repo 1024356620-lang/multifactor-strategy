@@ -1,0 +1,25 @@
+{
+  "source": "<LOCAL_PATH_NOT_PUBLISHED>",
+  "source_data_sha256": "3ace272d433ae28ee649035744d6f58bd70259cbe23c1cfc3326076b3ba4104e",
+  "source_code_sha256": {
+    "anomaly.py": "17d841920346279926ff5f4de1eb2940a679da1a226181e076d3fbba841717d5",
+    "attribution.py": "fc18bc456639a40b934d58c3068ebd02c1506ba6585fa0365057c9392816b5a5",
+    "backtest.py": "f737dee7e7cbdcc66c3d74b4f2a222ee49770be8bfadbe6cedef1d19fa83204c",
+    "config.py": "88f5e0633884d73c6b26515ba3813bb5a5b0dc4905d85210d12692d9765b0ab6",
+    "conftest.py": "f68c5716e286c5d7d9f1cd0c6c9bfbdb1b5e5c9ac3d0bea0be439c59161fed66",
+    "daily_nav.py": "bf16056167b75f90b6070c0cf855e2a08024ce7fcab4d76abf783c4c2fd39ff4",
+    "data_loader.py": "b0ca1de7e22dd7b30f9ecca59a7fe6db965954e236fd601eed05ae0a3bdc16a5",
+    "factor_calc.py": "c7ab24dc54e2474a0cfe685c2129b75422289cca06614354e4820f31abeb485d",
+    "fundamental.py": "e3ef1dfffcec69a95de04a1bdba25ab09a2008721280f82739d375b952a00a57",
+    "ic_analysis.py": "30b9ab075bd654098fc0052481efc54c17e63890371d6777f70698229cbbea7d",
+    "industry.py": "69e2ec75476a16616d69a82df23c4a9560f66566864fbffb20befbd700f35ace",
+    "ledger.py": "bbf71e3e7eb5c6aeb8e1cf5190071cd25e11e83fb4c1d89a1e356a6eb074b9f1",
+    "main.py": "3b12409ff124b7c6cc4c07e3e329027f1044ca70eba54410c8ab67bc0df22ea9",
+    "plot_results.py": "9c446bb8dc6137a34ab2393ad9cba1f066c046a9a5e97252564b7aca26dfef73",
+    "preprocess.py": "e8e65103ebd455d855b70379b275eb965106fbe2bfdaba11f9ab5e26fdbf6028",
+    "run_attribution.py": "42ae253d4c7bc8d582bd5c46207f40789f390d1efd98f05150400a38f8e60907",
+    "run_experiments_dev.py": "1d10e2e4f17337984d6db94f3c29f61cd8c85bee860c5b5a9b13fd4771551485",
+    "run_frozen_test.py": "0a7ff1d18bcb86210ec69c16389ca49cf2cb823e2cad55d97aeb7c50a4720a4e",
+    "valuation.py": "0b2faf2197d5fc03d34353a63cd7f69106c6e1b0106eca1c4c3f93e8e2c4fb78"
+  }
+}

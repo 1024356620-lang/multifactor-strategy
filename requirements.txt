@@ -1,5 +1,6 @@
-pandas==3.0.5
 numpy==2.5.1
-baostock==0.9.4
-matplotlib==3.11.1
-pytest==9.1.1
+pandas==3.0.5
+pyarrow==26.0.0
+scipy==1.18.1
+pytest>=7
+baostock

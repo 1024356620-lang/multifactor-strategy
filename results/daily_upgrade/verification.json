@@ -1,0 +1,333 @@
+{
+  "status": "passed",
+  "series_recomputed": 112,
+  "quarterly_reconstructions": 104,
+  "archived_quarters_checked": 100,
+  "independent_ledgers_replayed": 40,
+  "max_independent_nav_error": 2.4868995751603507e-13,
+  "original_factor_code_unchanged": true,
+  "new_strategies_cash_funded": true,
+  "legacy_fee_credit_is_diagnostic_only": true,
+  "ledger_checks": [
+    {
+      "period": "development",
+      "scheme": "combo_50_50",
+      "policy": "delta",
+      "trades": 4007,
+      "holdings_rows": 164476,
+      "max_independent_nav_error": 1.9273471707492718e-13
+    },
+    {
+      "period": "development",
+      "scheme": "combo_50_50",
+      "policy": "full_rebuild",
+      "trades": 5420,
+      "holdings_rows": 164476,
+      "max_independent_nav_error": 2.389199948993337e-13
+    },
+    {
+      "period": "development",
+      "scheme": "combo_50_50",
+      "policy": "funded_price_only",
+      "trades": 5432,
+      "holdings_rows": 159343,
+      "max_independent_nav_error": 2.020605904817785e-13
+    },
+    {
+      "period": "development",
+      "scheme": "combo_50_50",
+      "policy": "legacy_credit",
+      "trades": 5432,
+      "holdings_rows": 159343,
+      "max_independent_nav_error": 1.8429702208777599e-13
+    },
+    {
+      "period": "development",
+      "scheme": "combo_50_50",
+      "policy": "quarter_exit",
+      "trades": 5420,
+      "holdings_rows": 159242,
+      "max_independent_nav_error": 1.5276668818842154e-13
+    },
+    {
+      "period": "development",
+      "scheme": "current_2f",
+      "policy": "delta",
+      "trades": 2593,
+      "holdings_rows": 89783,
+      "max_independent_nav_error": 2.460254222569347e-13
+    },
+    {
+      "period": "development",
+      "scheme": "current_2f",
+      "policy": "full_rebuild",
+      "trades": 2952,
+      "holdings_rows": 89783,
+      "max_independent_nav_error": 1.6120438317557273e-13
+    },
+    {
+      "period": "development",
+      "scheme": "current_2f",
+      "policy": "funded_price_only",
+      "trades": 2958,
+      "holdings_rows": 86911,
+      "max_independent_nav_error": 1.3145040611561853e-13
+    },
+    {
+      "period": "development",
+      "scheme": "current_2f",
+      "policy": "legacy_credit",
+      "trades": 2958,
+      "holdings_rows": 86911,
+      "max_independent_nav_error": 1.8074430840897548e-13
+    },
+    {
+      "period": "development",
+      "scheme": "current_2f",
+      "policy": "quarter_exit",
+      "trades": 2952,
+      "holdings_rows": 86925,
+      "max_independent_nav_error": 1.3677947663381929e-13
+    },
+    {
+      "period": "development",
+      "scheme": "lowvol_only",
+      "policy": "delta",
+      "trades": 2065,
+      "holdings_rows": 89593,
+      "max_independent_nav_error": 1.2390088954816747e-13
+    },
+    {
+      "period": "development",
+      "scheme": "lowvol_only",
+      "policy": "full_rebuild",
+      "trades": 2950,
+      "holdings_rows": 89593,
+      "max_independent_nav_error": 9.85878045867139e-14
+    },
+    {
+      "period": "development",
+      "scheme": "lowvol_only",
+      "policy": "funded_price_only",
+      "trades": 2958,
+      "holdings_rows": 86911,
+      "max_independent_nav_error": 8.459899447643693e-14
+    },
+    {
+      "period": "development",
+      "scheme": "lowvol_only",
+      "policy": "legacy_credit",
+      "trades": 2958,
+      "holdings_rows": 86911,
+      "max_independent_nav_error": 8.948397578478762e-14
+    },
+    {
+      "period": "development",
+      "scheme": "lowvol_only",
+      "policy": "quarter_exit",
+      "trades": 2950,
+      "holdings_rows": 86737,
+      "max_independent_nav_error": 1.0658141036401503e-13
+    },
+    {
+      "period": "development",
+      "scheme": "market_equal",
+      "policy": "delta",
+      "trades": 6224,
+      "holdings_rows": 360336,
+      "max_independent_nav_error": 2.0472512574087887e-13
+    },
+    {
+      "period": "development",
+      "scheme": "market_equal",
+      "policy": "full_rebuild",
+      "trades": 11856,
+      "holdings_rows": 360336,
+      "max_independent_nav_error": 2.184918912462308e-13
+    },
+    {
+      "period": "development",
+      "scheme": "market_equal",
+      "policy": "funded_price_only",
+      "trades": 11882,
+      "holdings_rows": 349105,
+      "max_independent_nav_error": 2.4868995751603507e-13
+    },
+    {
+      "period": "development",
+      "scheme": "market_equal",
+      "policy": "legacy_credit",
+      "trades": 11882,
+      "holdings_rows": 349105,
+      "max_independent_nav_error": 2.020605904817785e-13
+    },
+    {
+      "period": "development",
+      "scheme": "market_equal",
+      "policy": "quarter_exit",
+      "trades": 11856,
+      "holdings_rows": 348838,
+      "max_independent_nav_error": 1.7141843500212417e-13
+    },
+    {
+      "period": "followup",
+      "scheme": "combo_50_50",
+      "policy": "delta",
+      "trades": 786,
+      "holdings_rows": 30434,
+      "max_independent_nav_error": 1.3322676295501878e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "combo_50_50",
+      "policy": "full_rebuild",
+      "trades": 1016,
+      "holdings_rows": 30434,
+      "max_independent_nav_error": 1.3322676295501878e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "combo_50_50",
+      "policy": "funded_price_only",
+      "trades": 1016,
+      "holdings_rows": 29686,
+      "max_independent_nav_error": 1.1546319456101628e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "combo_50_50",
+      "policy": "legacy_credit",
+      "trades": 1016,
+      "holdings_rows": 29686,
+      "max_independent_nav_error": 1.554312234475219e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "combo_50_50",
+      "policy": "quarter_exit",
+      "trades": 1016,
+      "holdings_rows": 29686,
+      "max_independent_nav_error": 1.1546319456101628e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "current_2f",
+      "policy": "delta",
+      "trades": 536,
+      "holdings_rows": 17809,
+      "max_independent_nav_error": 3.6637359812630166e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "current_2f",
+      "policy": "full_rebuild",
+      "trades": 596,
+      "holdings_rows": 17809,
+      "max_independent_nav_error": 2.6645352591003757e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "current_2f",
+      "policy": "funded_price_only",
+      "trades": 596,
+      "holdings_rows": 17363,
+      "max_independent_nav_error": 2.9976021664879227e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "current_2f",
+      "policy": "legacy_credit",
+      "trades": 596,
+      "holdings_rows": 17363,
+      "max_independent_nav_error": 3.730349362740526e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "current_2f",
+      "policy": "quarter_exit",
+      "trades": 596,
+      "holdings_rows": 17363,
+      "max_independent_nav_error": 2.9976021664879227e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "lowvol_only",
+      "policy": "delta",
+      "trades": 438,
+      "holdings_rows": 17809,
+      "max_independent_nav_error": 1.4432899320127035e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "lowvol_only",
+      "policy": "full_rebuild",
+      "trades": 596,
+      "holdings_rows": 17809,
+      "max_independent_nav_error": 1.554312234475219e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "lowvol_only",
+      "policy": "funded_price_only",
+      "trades": 596,
+      "holdings_rows": 17363,
+      "max_independent_nav_error": 1.5765166949677223e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "lowvol_only",
+      "policy": "legacy_credit",
+      "trades": 596,
+      "holdings_rows": 17363,
+      "max_independent_nav_error": 1.865174681370263e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "lowvol_only",
+      "policy": "quarter_exit",
+      "trades": 596,
+      "holdings_rows": 17363,
+      "max_independent_nav_error": 1.5765166949677223e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "market_equal",
+      "policy": "delta",
+      "trades": 1496,
+      "holdings_rows": 71464,
+      "max_independent_nav_error": 1.2212453270876722e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "market_equal",
+      "policy": "full_rebuild",
+      "trades": 2392,
+      "holdings_rows": 71464,
+      "max_independent_nav_error": 9.103828801926284e-15
+    },
+    {
+      "period": "followup",
+      "scheme": "market_equal",
+      "policy": "funded_price_only",
+      "trades": 2392,
+      "holdings_rows": 69672,
+      "max_independent_nav_error": 1.1324274851176597e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "market_equal",
+      "policy": "legacy_credit",
+      "trades": 2392,
+      "holdings_rows": 69672,
+      "max_independent_nav_error": 1.0436096431476471e-14
+    },
+    {
+      "period": "followup",
+      "scheme": "market_equal",
+      "policy": "quarter_exit",
+      "trades": 2392,
+      "holdings_rows": 69672,
+      "max_independent_nav_error": 1.1324274851176597e-14
+    }
+  ]
+}
