@@ -15,6 +15,7 @@ def main():
     if command=='list':
         print(config['description']);print('\n'.join(r['series'] for r in summary));return
     if command=='report':
+        print('Historical static sample. Dynamic results: python -I research/verify_release.py')
         print(config['description'])
         for r in summary:print(f"{r['series']}: total={float(r['total_return']):.2%}, annual={float(r['annual_return']):.2%}, Sharpe={float(r['sharpe']):.3f}, drawdown={float(r['max_drawdown']):.2%}")
         return
@@ -44,5 +45,7 @@ def main():
         assert not any(float(r['mean_daily_difference'])>0 and float(r['holm_p'])<.05 for r in tests)
     manifest=json.loads((ROOT/'publication_manifest.json').read_text(encoding='utf-8'))
     for name,digest in manifest['files'].items():assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==digest,name
-    print(f"PASS: {len(groups)} daily series; resume figures; {len(manifest['files'])} file hashes. This verifies published outputs, not raw-data/model reproducibility.")
+    print(f"PASS: {len(groups)} legacy series and {len(manifest['files'])} file hashes.")
+    import runpy
+    runpy.run_path(str(ROOT/'research/verify_release.py'))['verify']()
 if __name__=='__main__':main()

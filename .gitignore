@@ -6,6 +6,15 @@ venv/
 .env.*
 /raw_data/
 /data/
+/results/*/daily.csv
+!/results/current/daily.csv
+!/results/release/daily.csv
+/results/*/*targets*.csv
+/results/*/*holdings*.csv
+/results/*/*trades*.csv
+/results/*/*exceptions*.csv
+/research/JQ-CDN*.cmd
+/research/jq_cdn_check.py
 /klines.pkl
 /seq_features.parquet
 /runs/
